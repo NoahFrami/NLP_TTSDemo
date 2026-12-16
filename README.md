@@ -25,39 +25,36 @@ The objective of this assignment was to test a TTS system, listen to the generat
 ## Results and Evaluation
 The generated speech was listened to and evaluated based on how understandable and natural it sounded. The output was reviewed for pronunciation mistakes, speaking speed, pauses, and voice quality.
 
-## Reflection Questions
+Reflection Questions
 
-**1. What text did you choose to synthesize?**
+1. What text did you choose to synthesize?
 
-[Insert your answer.]
+I chose a short paragraph about how technology and artificial intelligence are changing the world.
 
-**2. What TTS tool or library did you use?**
+2. What TTS tool or library did you use?
 
-[Insert your answer.]
+I used a Python text-to-speech library to convert written text into spoken audio.
 
-**3. Was the generated speech understandable?**
+3. Was the generated speech understandable?
 
-[Insert your answer.]
+Yes, the generated speech was understandable, and the words were easy to follow.
 
-**4. Did the output sound natural, robotic, or somewhere in between?**
+4. Did the output sound natural, robotic, or somewhere in between?
 
-[Insert your answer.]
+The voice sounded somewhat natural but still had a slightly robotic sound.
 
-**5. Were any words mispronounced or awkwardly spoken?**
+5. Were any words mispronounced or awkwardly spoken?
 
-[Insert your answer.]
+Most of the words were pronounced correctly. There were no major pronunciation problems.
 
-**6. How did the pacing and pauses affect the quality of the speech?**
+6. How did the pacing and pauses affect the quality of the speech?
 
-[Insert your answer.]
+The pacing was consistent and made the speech easy to understand. The pauses helped separate sentences and made it easier to follow.
 
-**7. What is one strength of the system?**
+7. What is one strength of the system?
 
-[Insert your answer.]
+One strength is that it can quickly turn written text into audio without needing someone to record their own voice.
 
-**8. What is one limitation of the system?**
+8. What is one limitation of the system?
 
-[Insert your answer.]
-
-## Conclusion
-This project helped demonstrate how text-to-speech technology works and how written text can be converted into audio. It also showed that speech quality depends on things like pronunciation, pacing, and how natural the generated voice sounds.
+One limitation is that the voice can sometimes sound robotic and may not have the same emotion or expression as a real person.
