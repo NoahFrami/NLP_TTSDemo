@@ -25,7 +25,7 @@ The objective of this assignment was to test a TTS system, listen to the generat
 ## Results and Evaluation
 The generated speech was listened to and evaluated based on how understandable and natural it sounded. The output was reviewed for pronunciation mistakes, speaking speed, pauses, and voice quality.
 
-Reflection Questions
+## Reflection Questions
 
 1. What text did you choose to synthesize?
 
